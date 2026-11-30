@@ -9,6 +9,17 @@
 body{
       background-color: var(--color-background);
       font-family: var(--font-body);
+      min-height: 300vh;
+       overflow-y: auto;
+}
+
+main{
+    background: linear-gradient(
+        to bottom,
+        #0A0804 100px,
+        #0E0D0B 350px,
+        #11100E 600px
+    );
 }
 
 .menu{
@@ -18,18 +29,35 @@ body{
    background-color: var(--color-menu);
    padding: 20px 8%;
    color: var(--color-text-padrao);
-   border: 2px solid var(--color-border);
+   border: 2px solid var(--color-border-dark);
 }
 
 .links{
       display: flex;
     align-items: center;
-    gap: 125px;
+    justify-content: center;
+    gap:260px;
+   
 }
 
 .links h2:hover{
     color: var(--color-text-destaque);
     transition: all 0.3s ease;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.FT-restaurante{
+    width: 600px;
+    height: 400px;
+    background-color: white;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 4rem);
 }
 
 
