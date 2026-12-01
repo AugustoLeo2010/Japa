@@ -15,11 +15,11 @@ html {
     
     --color-text-padrao: white;
 
-    --font-size-h1: 45px;
-    --font-size-h2: 30px;
-    --font-size-h3: 25px;
-    --font-size-h4: 20px;
-    --font-size-h5: 15px;
+    --font-size-h1: 35px;
+    --font-size-h2: 25px;
+    --font-size-h3: 20px;
+    --font-size-h4: 15px;
+    --font-size-h5: 10px;
 
     --font-title: "Cormorant Garamond", sans-serif;
     --font-body: "Montserrat", sans-serif;

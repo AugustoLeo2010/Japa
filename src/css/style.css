@@ -13,16 +13,15 @@ body{
        max-width: 100vw;
 }
 
-main{
+main {
     background: linear-gradient(
         to bottom,
-        #0A0804 100px,
-        #0E0D0B 350px,
-        #11100E 600px
+        #0A0804 0%,
+        #0B0906 15%,
+        #0D0B08 35%,
+        #0F0E0B 60%,
+        #11100E 100%
     );
-
-    display: flex;
-    padding: 0 30px;
 }
 
 .menu{
@@ -50,15 +49,16 @@ main{
 
 
 
-.FT-restaurante{
+.Informacoes{
     display: flex;
-    gap: 10px;
+    padding: 20px;
+    gap: 60px;
     height: 330px;
     margin-left: 60px;
     margin-top: 40px
 }
 
-.FT-restaurante img {
+.img-restaurante {
     width: 100%;
     max-width: 550px;
     height: auto;
@@ -72,6 +72,10 @@ main{
 .fundo img {
     height: calc(100vh - 115px) ;
     object-fit: cover;
+}
+
+.txt-restaurante {
+    padding: 20px;
 }
 
 
