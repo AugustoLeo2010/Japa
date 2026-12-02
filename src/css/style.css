@@ -38,7 +38,7 @@ main {
       display: flex;
     align-items: center;
     justify-content: center;
-    gap:230px;
+    gap:260px;
    
 }
 
@@ -47,7 +47,16 @@ main {
     transition: all 0.3s ease;
 }
 
+.logo {
+    display: flex;
+    justify-content: center;
+}
 
+.img-logo{
+    height: calc(100vh - 115px);
+    object-fit: cover;
+    opacity: 0.7;
+}
 
 .Restaurante{
     display: flex;
@@ -62,6 +71,8 @@ main {
     width: 100%;
     max-width: 550px;
     height: auto;
+    opacity: 0.7;
+    border-radius: 8px;
 }
 
 .txt-restaurante {
@@ -81,25 +92,18 @@ main {
     width: 100%;
     max-width: 550px;
     height: auto;
+    opacity: 0.7;
+    border-radius: 8px;
 }
 
 .txt-historia {
     padding: 20px;
+    
 }
 
-.fundo {
-    display: flex;
-    justify-content: center;
+.img-Alimentos{
+    margin-top: 150px;
+    border-radius: 8px;
+    opacity: 0.5;
 }
-
-.fundo img {
-    height: calc(100vh - 115px) ;
-    object-fit: cover;
-}
-
-
-
-
-
-
 
