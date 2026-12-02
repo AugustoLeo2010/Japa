@@ -38,7 +38,7 @@ main {
       display: flex;
     align-items: center;
     justify-content: center;
-    gap:260px;
+    gap:285px;
    
 }
 
@@ -98,7 +98,6 @@ main {
 
 .txt-historia {
     padding: 20px;
-    
 }
 
 .img-Alimentos{
