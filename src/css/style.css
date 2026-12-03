@@ -56,6 +56,7 @@ main {
     height: calc(100vh - 115px);
     object-fit: cover;
     opacity: 0.7;
+    transition: all 0.3s ease;
 }
 
 .Restaurante{
@@ -73,6 +74,7 @@ main {
     height: auto;
     opacity: 0.7;
     border-radius: 8px;
+    transition: all 0.3s ease;
 }
 
 .txt-restaurante {
@@ -94,15 +96,32 @@ main {
     height: auto;
     opacity: 0.7;
     border-radius: 8px;
+    transition: all 0.3s ease;
 }
 
 .txt-historia {
     padding: 20px;
 }
 
-.img-Alimentos{
-    margin-top: 150px;
-    border-radius: 8px;
-    opacity: 0.5;
+.Alimentos{
+    position: relative;
+    width: 100%;
 }
 
+.Alimentos img{
+    margin-top: 110px;
+    border-radius: 8px;
+    width: 100%;
+    position: block;
+    opacity: 0.5;
+    transition: all 0.3s ease;
+}
+
+.Alimentos h1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 80px;
+}
