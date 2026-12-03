@@ -125,3 +125,20 @@ main {
     color: white;
     font-size: 80px;
 }
+
+.cardapio-foods{
+    display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        justify-content: center;
+        gap: 30px;
+        width: 90px;
+        margin: 50px auto;
+
+}
+
+.prato img{
+    width: 580px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 8px;
+}
