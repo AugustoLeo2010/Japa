@@ -84,7 +84,7 @@ main {
 .Historia{
     display: flex;
     padding: 20px;
-    gap: 60px;
+    gap: 40px;
     height: 330px;
     margin-left: 60px;
     margin-top: 40px
@@ -136,10 +136,32 @@ main {
 
 }
 
+.prato{
+    width: 100%;
+    background-color: var(--color-background-light);
+    border-radius: 8px;
+}
+
 .prato img{
     width: 550px;
     height: 320px;
     object-fit: cover;
-    border-radius: 8px;
-    padding: 20px;
+    padding: 0px;
+    margin: 0px;
+}
+
+.informacoes-prato{
+    display: flex;
+    justify-content: space-around;
+    width: 550px;
+    height: 50px;
+    padding: 12px;
+    border: 0;
+    border-radius: 5px;
+    font-size: var(--font-size-h3);
+    background-color: var(--color-background-light);
+}
+
+.informacoes-prato h3{
+    color: var(--color-text-destaque);
 }
