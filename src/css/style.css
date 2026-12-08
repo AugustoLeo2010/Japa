@@ -165,3 +165,22 @@ main {
 .informacoes-prato h3{
     color: var(--color-text-destaque);
 }
+
+footer{
+    display: flex;
+    justify-content: flex-start;
+    align-items: space-around;
+    background-color: white;
+    padding: 20px;
+    width: 1500px;
+    height: 300px;
+}
+
+footer h2{
+    color: black;
+    padding: 10px; 
+}
+
+footer h3{
+    color: black;
+}
