@@ -28,25 +28,30 @@ html {
 
 h1{
  font-size: var(--font-size-h1);
+ font-weight: 600;
  color: var(--color-text-padrao);
 }
 
 h2{
  font-size: var(--font-size-h2);
+ font-weight: 500;
  color: var(--color-text-padrao);
 }
 
 h3{
  font-size: var(--font-size-h3);
+ font-weight: 400;
  color: var(--color-text-padrao);
 }
 
 h4{
  font-size: var(--font-size-h4);
+ font-weight: 300;
  color: var(--color-text-padrao);
 }
 
 h5{
  font-size: var(--font-size-h5);
+ font-weight: 200px;
  color: var(--color-text-padrao);
 }
