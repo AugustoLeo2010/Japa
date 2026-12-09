@@ -38,11 +38,11 @@ main {
       display: flex;
     align-items: center;
     justify-content: center;
-    gap:285px;
+    gap: 230px;
    
 }
 
-.links h2:hover{
+.links h1:hover{
     color: var(--color-text-destaque);
     transition: all 0.3s ease;
 }
@@ -140,6 +140,7 @@ main {
     width: 100%;
     background-color: var(--color-background-light);
     border-radius: 8px;
+    border: 2px solid var(--color-border-dark);
 }
 
 .prato img{
@@ -156,7 +157,6 @@ main {
     width: 550px;
     height: 50px;
     padding: 12px;
-    border: 0;
     border-radius: 5px;
     font-size: var(--font-size-h3);
     background-color: var(--color-background-light);
@@ -167,13 +167,19 @@ main {
 }
 
 footer{
-     display: flex;
+    display: flex;
     justify-content: center;
     align-items: center;
-    background-color: white;
+    background-color: var(--color-menu);
+    border: 2px solid var(--color-border-dark);
     padding: 40px;
     width: 100%;
     min-height: 250px;
+}
+
+footer h1:hover{
+    color: var(--color-text-destaque);
+    transition: all 0.3s ease;
 }
 
 .info-footer{
@@ -192,15 +198,12 @@ footer{
     text-align: center;
 }
 
-footer h1{
-    color: black;
+.footer-item h2:hover{
+    color: var(--color-text-destaque);
+    transition: all 0.3s ease;
 }
 
-footer h2{
-    color: black;
-    padding: 10px; 
-}
-
-footer h3{
-    color: black;
+.footer-item h3:hover{
+    color: var(--color-text-destaque);
+    transition: all 0.3s ease;
 }
