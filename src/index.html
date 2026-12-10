@@ -12,13 +12,13 @@
 </head>
 <body>
 
-    <header class="menu">
+    <header id="inicio" class="menu">
 
     <nav class="links">
-    <h1>inicio</h1>
-    <h1>cardapio</h1>
-    <h1>sobre-nós</h1>
-    <h1>contato</h1>
+    <a href="#inicio">inicio</a>
+    <a href="#sobre-nos">sobre-nós</a>
+    <a href="#cardapio">cardapio</a>
+    <a href="#footer">contato</a>
     </nav>
 
     </header>
@@ -27,7 +27,7 @@
       <img class="img-logo" src="css/images/logo.png" alt="Sakura Ya">
       </div>
 
-    <div class="Restaurante">
+    <div id="sobre-nos" class="Restaurante">
         <img class="img-restaurante" src="css/images/Sakura Ya.png" alt="Sakura Ya">
         <div class="txt-restaurante">
             <h1>Quem somos nos?</h1>
@@ -51,7 +51,7 @@
             
         </div>
 
-        <div class="Alimentos">
+        <div id="cardapio" class="Alimentos">
         <img src="css/images/Comidas&Bebidas.jpg" alt="Alimentos">
         <h1>Foods and Drinks</h1>
 
@@ -108,29 +108,45 @@
         </div>
 
         </div>
-        <footer>
 
-        <div class="info-footer">   
-        
+        <footer id="footer">
+        <div class="info-footer">
+
         <div class="footer-item">
-            <h2>Endereço</h2> 
-            <h3>Liberdade</h3>
-        </div>      
-        
+            <h2>Endereço</h2>
+            <div class="linha"></div>
+            <h3>Rua Bento Branco de Andrade Filho</h3>
+            <h3>Santo Amaro - São Paulo / SP</h3>
+        </div>
+
         <div class="footer-item">
-            <h2>Redes sociais</h2> 
-            <h3>SakuraYA</h3>
-        </div> 
+            <h2>Redes-Sociais</h2>
+            <div class="linha"></div>
+            <div class="footer-icon">
+                <img src="css/images/instagram.svg" alt="Instagram">
+                <h3>Facebook</h3>
+            </div>
+            <div class="footer-icon">
+                <img src="css/images/facebook.svg" alt="Facebook">
+                <h3>Instagram</h3>
+            </div>
+        </div>
 
         <div class="footer-item">
             <h2>Contato</h2>
-            <h3>11984037601</h3>
-        </div>
-        
+            <div class="linha"></div>
+            <div class="footer-icon">
+                <img src="css/images/telefone.svg" alt="Telefone">
+                <h3>(11) 98403-7601</h3>
+            </div>
         </div>
 
-        <h1>Feito por Augusto Léo</h1>
-            
-        </footer>
+    </div>
+
+    <h1>Feito por Augusto Léo</h1>
+    
+</footer>
+
 </body>
+
 </html>

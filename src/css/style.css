@@ -6,11 +6,15 @@
     box-sizing:border-box;
 }
 
+html{
+    scroll-behavior: smooth;
+}
+
 body{
-      background-color: var(--color-background);
-      font-family: var(--font-body);
-      height: fit-content;
-       max-width: 100vw;
+    background-color: var(--color-background);
+    font-family: var(--font-body);
+    height: fit-content;
+    max-width: 100vw;
 }
 
 main {
@@ -25,24 +29,31 @@ main {
 }
 
 .menu{
-   display: flex;
-   align-items: center;
-   justify-content: space-between;
-   background-color: var(--color-menu);
-   padding: 20px 8%;
-   color: var(--color-text-padrao);
-   border: 2px solid var(--color-border-dark);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--color-menu);
+    padding: 20px 8%;
+    color: var(--color-text-padrao);
+    border: 2px solid var(--color-border-dark);
 }
 
 .links{
-      display: flex;
+    display: flex;
     align-items: center;
     justify-content: center;
-    gap: 230px;
-   
+    gap: 280px;
 }
 
-.links h1:hover{
+.links a{
+    color: var(--color-text-padrao);
+    text-decoration: none;
+    font-size: var(--font-size-h1);
+    font-family: var(--font-title);
+    transition: all 0.3s ease;
+}
+
+.links a:hover{
     color: var(--color-text-destaque);
     transition: all 0.3s ease;
 }
@@ -105,6 +116,7 @@ main {
 
 .Alimentos{
     position: relative;
+    font-family: var(--font-body);
     width: 100%;
 }
 
@@ -132,6 +144,7 @@ main {
         justify-content: center;
         gap: 30px;
         width: 90px;
+        max-width: 1200px;
         margin: 50px auto;
 
 }
@@ -144,7 +157,7 @@ main {
 }
 
 .prato img{
-    width: 550px;
+    width: 100%;
     height: 320px;
     object-fit: cover;
     padding: 0px;
@@ -193,9 +206,30 @@ footer h1:hover{
 .footer-item {
     display: flex;
     flex-direction: column;
-    align-items: center;
     gap: 25px;
-    text-align: center;
+}
+
+    .footer-icon{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-icon img{
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    display: block;
+}
+
+.linha{
+    background-color: white;
+    width: 100px;
+    height: 2px;
+}
+
+.footer-item h2{
+    font-weight: bold;
 }
 
 .footer-item h2:hover{
