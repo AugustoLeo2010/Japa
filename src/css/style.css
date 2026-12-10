@@ -126,7 +126,6 @@ main {
     width: 100%;
     position: block;
     opacity: 0.5;
-    transition: all 0.3s ease;
 }
 
 .Alimentos h1{
@@ -177,6 +176,7 @@ main {
 
 .informacoes-prato h3{
     color: var(--color-text-destaque);
+    font-family: var(--font-body);
 }
 
 footer{
